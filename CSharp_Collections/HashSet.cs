@@ -26,8 +26,13 @@ namespace CSharp_Collections_HashSet
             bool checkname = UserName.Contains("Sheeru");
             Console.WriteLine($"the checked username exist : {checkname}");
 
+            // remove a value from hashset
 
-
+            UserName.Remove("Bappu");
+            foreach (string item in UserName)
+            {
+                Console.WriteLine($" the items : {item}");
+            }
 
 
 
